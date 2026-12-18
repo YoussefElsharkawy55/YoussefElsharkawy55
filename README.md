@@ -1,16 +1,21 @@
-## Hi there 👋
+# Youssef Amr Ahmed Elsharkawy
 
-<!--
-**YoussefElsharkawy55/YoussefElsharkawy55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software engineer · Cairo, Egypt**  
+Java, Spring Boot, C# and .NET · [LinkedIn](https://www.linkedin.com/in/youssef-amr-ahmed/)
 
-Here are some ideas to get you started:
+I build APIs and connect business systems. Much of my work comes down to deciding when two records describe the same thing. I’ve mapped donation IDs between a donation platform and a CRM, and written regression tests to check that blank spreadsheet cells preserve existing employee data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also work on SAP Business One integration, including company access checks, database routing and PostgreSQL search.
+
+## Start with [Receipt Sync](https://github.com/YoussefElsharkawy55/receipt-sync)
+
+What happens if an API saves a receipt but the caller never gets the response? This Java 21 demo handles retries with synthetic data. [Read the implementation](https://github.com/YoussefElsharkawy55/receipt-sync/blob/main/ReceiptSync.java) or [see two amounts compete for the same ID](https://github.com/YoussefElsharkawy55/receipt-sync/blob/main/ReceiptSyncTest.java).
+
+## Other projects
+
+| Project | What to explore |
+| --- | --- |
+| [Vehicle Plate Management](https://github.com/YoussefElsharkawy55/Traffic_System) | Follow a traffic violation from the SQL Server data model to reporting queries. |
+| [Eyes on Safety](https://github.com/YoussefElsharkawy55/Eyes-on-Safety) | Explore how our graduation team connected Python computer vision services with a Flutter client. |
+
+I’m interested in backend, systems integration and full-stack engineering opportunities. [Get in touch on LinkedIn](https://www.linkedin.com/in/youssef-amr-ahmed/).
